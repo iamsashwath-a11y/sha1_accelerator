@@ -1,0 +1,24 @@
+[*]
+[*] GTKWave Save File for SHA-1 Accelerator Testbench
+[*]
+[dumpfile] "sha1_accel_wave.vcd"
+[timestart] 0
+[size] 1600 900
+*-1.1 200 0
+@800
+tb_sha1_accelerator.clk
+tb_sha1_accelerator.rst_n
+@1000
+tb_sha1_accelerator.cs
+tb_sha1_accelerator.we
+tb_sha1_accelerator.addr[7:0]
+tb_sha1_accelerator.wdata[31:0]
+tb_sha1_accelerator.rdata[31:0]
+@800
+tb_sha1_accelerator.dut.u_core.state[1:0]
+tb_sha1_accelerator.dut.u_core.round_cnt[6:0]
+tb_sha1_accelerator.dut.core_ready
+@1000
+tb_sha1_accelerator.dut.core_digest[159:0]
+[pattern_trace] 1
+[pattern_trace] 0

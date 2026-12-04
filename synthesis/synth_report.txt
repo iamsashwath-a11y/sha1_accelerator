@@ -1,0 +1,66 @@
+15. Printing statistics.
+
+=== sha1_accelerator ===
+
+   Number of wires:                373
+   Number of wire bits:           1639
+   Number of public wires:          28
+   Number of public wire bits:    1294
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                891
+     $_AND_                        175
+     $_DFFE_PN0P_                  512
+     $_DFF_PN0_                      1
+     $_NAND_                       193
+     $_NOR_                          5
+     $_NOT_                          4
+     sha1_core                       1
+
+=== sha1_core ===
+
+   Number of wires:               3364
+   Number of wire bits:           5939
+   Number of public wires:          38
+   Number of public wire bits:    1645
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               4976
+     $_AND_                        362
+     $_DFFE_PN0N_                   80
+     $_DFFE_PN0P_                  682
+     $_DFFE_PN1N_                   80
+     $_NAND_                      2746
+     $_NOR_                         88
+     $_NOT_                         39
+     $_OR_                         243
+     $_XNOR_                       285
+     $_XOR_                        371
+
+=== design hierarchy ===
+
+   sha1_accelerator                  1
+     sha1_core                       1
+
+   Number of wires:               3737
+   Number of wire bits:           7578
+   Number of public wires:          66
+   Number of public wire bits:    2939
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               5866
+     $_AND_                        537
+     $_DFFE_PN0N_                   80
+     $_DFFE_PN0P_                 1194
+     $_DFFE_PN1N_                   80
+     $_DFF_PN0_                      1
+     $_NAND_                      2939
+     $_NOR_                         93
+     $_NOT_                         43
+     $_OR_                         243
+     $_XNOR_                       285
+     $_XOR_                        371
+

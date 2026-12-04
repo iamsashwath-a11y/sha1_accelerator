@@ -1,0 +1,24 @@
+# Read the design
+read_verilog sha1_core.v
+read_verilog sha1_accelerator.v
+
+# Set the top module
+hierarchy -check -top sha1_accelerator
+
+# Generic synthesis passes
+proc; opt; fsm; opt; memory; opt
+
+# Technology mapping to generic standard cells
+techmap; opt
+
+# Map to generic gate library (built-in Yosys cell models)
+abc -g AND,OR,XOR,NAND,NOR,XNOR
+
+# Clean up
+opt_clean
+
+# Print statistics
+stat
+
+# Print detailed report
+tee -o synth_report.txt stat

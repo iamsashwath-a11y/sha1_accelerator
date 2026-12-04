@@ -1,0 +1,24 @@
+# Simulation artifacts
+*.out
+*.vvp
+
+# OpenLane run directories (large, regenerable — keep only physical_design/ curated outputs)
+OpenLane/designs/*/runs/
+OpenLane/venv/
+OpenLane/build/
+
+# PDK (large, downloaded separately via `make` / ciel)
+*.lib
+*.lef
+*.tlef
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+
+# Local archive of the earlier September 2026 report set; current curated reports
+# correspond to the GDS in physical_design/sha1_accelerator.gds.
+physical_design/reports_RUN_2026.09.02_08.52.44_archive/
